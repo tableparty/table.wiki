@@ -1,0 +1,1 @@
+To point to an area on the map, hold the `alt` key on your keyboard and click the area on the map you'd like to point to.
