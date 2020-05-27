@@ -1,3 +1,3 @@
 Tokens used are the home page and fixtures are by [Kaitlynn Peavler](https://www.patreon.com/thedicegoddess) and licensed under a [Creative Commons Attribution-ShareAlike 3.0 Unported License](http://creativecommons.org/licenses/by-sa/3.0/), from the Prismatic Art Collection.
 
-The Map used on the home page and fixtures is from [Rosewood Street Sewers](https://dysonlogos.blog/2019/08/12/sewers/) by Dawson Logos.
+The Map used on the home page and fixtures is from [Rosewood Street Sewers](https://dysonlogos.blog/2019/08/12/sewers/) by Dyson Logos.
